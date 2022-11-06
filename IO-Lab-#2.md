@@ -1,0 +1,1 @@
+Most of the report shows general diagnostics of the pcs performance of the RAM, GPU, and CPU. It also determines if there may be any issues with the system. Viewing this report is typically only used to find out which version of Windows is currently installed, as there may be times when a new Windows update may create issues with your DAW, plugin, or audio interface drivers.
