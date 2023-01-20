@@ -1,0 +1,1 @@
+in class I learned how to download and install virtual machines for both windows and ubuntu. I figured out that some of the files are ready were installed on most of the computers so it was easier for me. i also learned how to setup operating system by answering the many tedious question by the computer overall it was easy I had no issues
